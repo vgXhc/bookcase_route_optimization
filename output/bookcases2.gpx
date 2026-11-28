@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="GDAL 3.8.5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata>
+<bounds minlat="43.049543300000003" minlon="-89.451381200000000" maxlat="43.068260000000002" maxlon="-89.423974999999999"/>                                     
+</metadata>
+<rte>
+  <rtept lat="43.06826" lon="-89.423975">
+  </rtept>
+  <rtept lat="43.0577544" lon="-89.4266174">
+  </rtept>
+  <rtept lat="43.0570554" lon="-89.4302904">
+  </rtept>
+  <rtept lat="43.0576835" lon="-89.4322183">
+  </rtept>
+  <rtept lat="43.054461" lon="-89.4362926">
+  </rtept>
+  <rtept lat="43.0565323" lon="-89.4403377">
+  </rtept>
+  <rtept lat="43.0610171" lon="-89.4399896">
+  </rtept>
+  <rtept lat="43.0597839" lon="-89.444297">
+  </rtept>
+  <rtept lat="43.0575527" lon="-89.4446431">
+  </rtept>
+  <rtept lat="43.0564637" lon="-89.4468897">
+  </rtept>
+  <rtept lat="43.0573217" lon="-89.446874">
+  </rtept>
+  <rtept lat="43.0562088" lon="-89.4513812">
+  </rtept>
+  <rtept lat="43.0540146" lon="-89.4480453">
+  </rtept>
+  <rtept lat="43.0533419" lon="-89.4467697">
+  </rtept>
+  <rtept lat="43.0533039" lon="-89.4457296">
+  </rtept>
+  <rtept lat="43.0503965" lon="-89.4479745">
+  </rtept>
+  <rtept lat="43.050516" lon="-89.4491226">
+  </rtept>
+  <rtept lat="43.0495433" lon="-89.4498958">
+  </rtept>
+</rte>
+</gpx>

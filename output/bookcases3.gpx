@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="GDAL 3.8.5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata>
+<bounds minlat="43.040958900000000" minlon="-89.447869600000004" maxlat="43.068260000000002" maxlon="-89.423974999999999"/>                                     
+</metadata>
+<rte>
+  <rtept lat="43.06826" lon="-89.423975">
+  </rtept>
+  <rtept lat="43.0565323" lon="-89.4403377">
+  </rtept>
+  <rtept lat="43.0467249" lon="-89.4444519">
+  </rtept>
+  <rtept lat="43.0454977" lon="-89.4422365">
+  </rtept>
+  <rtept lat="43.0422198" lon="-89.4478696">
+  </rtept>
+  <rtept lat="43.0409589" lon="-89.4448195">
+  </rtept>
+  <rtept lat="43.0411268" lon="-89.4445881">
+  </rtept>
+  <rtept lat="43.0427912" lon="-89.4435387">
+  </rtept>
+  <rtept lat="43.0413984" lon="-89.4420675">
+  </rtept>
+  <rtept lat="43.0460808" lon="-89.4395002">
+  </rtept>
+</rte>
+</gpx>

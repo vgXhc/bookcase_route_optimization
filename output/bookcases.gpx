@@ -1,0 +1,96 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="GDAL 3.8.5" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata>
+<bounds minlat="43.062192600000003" minlon="-89.423720000000003" maxlat="43.095098600000000" maxlon="-89.355219500000004"/>                                     
+</metadata>
+<rte>
+  <rtept lat="43.06829" lon="-89.42372">
+  </rtept>
+  <rtept lat="43.0676401" lon="-89.406501">
+  </rtept>
+  <rtept lat="43.070854" lon="-89.4069336">
+  </rtept>
+  <rtept lat="43.0696379" lon="-89.4042142">
+  </rtept>
+  <rtept lat="43.0771972" lon="-89.3879404">
+  </rtept>
+  <rtept lat="43.0771593" lon="-89.3877703">
+  </rtept>
+  <rtept lat="43.0822527" lon="-89.3813587">
+  </rtept>
+  <rtept lat="43.0840857" lon="-89.3788945">
+  </rtept>
+  <rtept lat="43.0857477" lon="-89.3727581">
+  </rtept>
+  <rtept lat="43.0864641" lon="-89.3721371">
+  </rtept>
+  <rtept lat="43.0902934" lon="-89.3733521">
+  </rtept>
+  <rtept lat="43.0923381" lon="-89.3726737">
+  </rtept>
+  <rtept lat="43.0923261" lon="-89.3719771">
+  </rtept>
+  <rtept lat="43.0903019" lon="-89.3676492">
+  </rtept>
+  <rtept lat="43.0886806" lon="-89.3682174">
+  </rtept>
+  <rtept lat="43.0883612" lon="-89.3686636">
+  </rtept>
+  <rtept lat="43.0896426" lon="-89.3668749">
+  </rtept>
+  <rtept lat="43.0950986" lon="-89.3568118">
+  </rtept>
+  <rtept lat="43.0947453" lon="-89.3563488">
+  </rtept>
+  <rtept lat="43.0906089" lon="-89.3564627">
+  </rtept>
+  <rtept lat="43.0852411" lon="-89.3563897">
+  </rtept>
+  <rtept lat="43.0845125" lon="-89.3552195">
+  </rtept>
+  <rtept lat="43.0840049" lon="-89.3563582">
+  </rtept>
+  <rtept lat="43.0827675" lon="-89.3594611">
+  </rtept>
+  <rtept lat="43.0854593" lon="-89.3601484">
+  </rtept>
+  <rtept lat="43.0843991" lon="-89.3611342">
+  </rtept>
+  <rtept lat="43.0835843" lon="-89.3622933">
+  </rtept>
+  <rtept lat="43.083702" lon="-89.3630813">
+  </rtept>
+  <rtept lat="43.0817605" lon="-89.362186">
+  </rtept>
+  <rtept lat="43.0799849" lon="-89.3667001">
+  </rtept>
+  <rtept lat="43.0802246" lon="-89.3704163">
+  </rtept>
+  <rtept lat="43.0775807" lon="-89.3704402">
+  </rtept>
+  <rtept lat="43.078616" lon="-89.3803886">
+  </rtept>
+  <rtept lat="43.0764128" lon="-89.3837393">
+  </rtept>
+  <rtept lat="43.0765773" lon="-89.38427">
+  </rtept>
+  <rtept lat="43.0740485" lon="-89.385733">
+  </rtept>
+  <rtept lat="43.0684328" lon="-89.3853044">
+  </rtept>
+  <rtept lat="43.0673943" lon="-89.3941576">
+  </rtept>
+  <rtept lat="43.0661951" lon="-89.3994823">
+  </rtept>
+  <rtept lat="43.0666417" lon="-89.403928">
+  </rtept>
+  <rtept lat="43.0656283" lon="-89.4041983">
+  </rtept>
+  <rtept lat="43.0643355" lon="-89.4087985">
+  </rtept>
+  <rtept lat="43.0621926" lon="-89.4113713">
+  </rtept>
+  <rtept lat="43.06829" lon="-89.42372">
+  </rtept>
+</rte>
+</gpx>

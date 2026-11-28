@@ -1,0 +1,777 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-07T16:26:06Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/3288092004",
+      "properties": {
+        "@id": "node/3288092004",
+        "addr:housenumber": "1221",
+        "addr:street": "Williamson Street",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2024-03-31",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3630813,
+          43.083702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4689623091",
+      "properties": {
+        "@id": "node/4689623091",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4042142,
+          43.0696379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5285248014",
+      "properties": {
+        "@id": "node/5285248014",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2026-02-15",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3726737,
+          43.0923381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6530509984",
+      "properties": {
+        "@id": "node/6530509984",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3704402,
+          43.0775807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9920251665",
+      "properties": {
+        "@id": "node/9920251665",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2026-02-15",
+        "name": "Little Free Library",
+        "public_bookcase:type": "wooden_cabinet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3668749,
+          43.0896426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9920251678",
+      "properties": {
+        "@id": "node/9920251678",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2026-06-15",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3682174,
+          43.0886806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9938328999",
+      "properties": {
+        "@id": "node/9938328999",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2024-11-23",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3704163,
+          43.0802246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11077590967",
+      "properties": {
+        "@id": "node/11077590967",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2026-06-16",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3601484,
+          43.0854593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11822907379",
+      "properties": {
+        "@id": "node/11822907379",
+        "addr:housenumber": "1314",
+        "addr:street": "Jenifer Street",
+        "amenity": "public_bookcase",
+        "check_date": "2026-06-13"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3611342,
+          43.0843991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12070625268",
+      "properties": {
+        "@id": "node/12070625268",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.385733,
+          43.0740485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12070625786",
+      "properties": {
+        "@id": "node/12070625786",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3563582,
+          43.0840049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13265331863",
+      "properties": {
+        "@id": "node/13265331863",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3667001,
+          43.0799849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335079858",
+      "properties": {
+        "@id": "node/13335079858",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library",
+        "public_bookcase:type": "reading_box"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4113713,
+          43.0621926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335079859",
+      "properties": {
+        "@id": "node/13335079859",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4087985,
+          43.0643355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335079861",
+      "properties": {
+        "@id": "node/13335079861",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4041983,
+          43.0656283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335079862",
+      "properties": {
+        "@id": "node/13335079862",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.403928,
+          43.0666417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335079863",
+      "properties": {
+        "@id": "node/13335079863",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.406501,
+          43.0676401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723553110",
+      "properties": {
+        "@id": "node/13723553110",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4069336,
+          43.070854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723553111",
+      "properties": {
+        "@id": "node/13723553111",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3994823,
+          43.0661951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723598359",
+      "properties": {
+        "@id": "node/13723598359",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3853044,
+          43.0684328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723598360",
+      "properties": {
+        "@id": "node/13723598360",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2026-06-12",
+        "name": "Little Free Library",
+        "public_bookcase:type": "building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3879404,
+          43.0771972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723598361",
+      "properties": {
+        "@id": "node/13723598361",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3837393,
+          43.0764128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723598362",
+      "properties": {
+        "@id": "node/13723598362",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3803886,
+          43.078616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723646844",
+      "properties": {
+        "@id": "node/13723646844",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3813587,
+          43.0822527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723646845",
+      "properties": {
+        "@id": "node/13723646845",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.362186,
+          43.0817605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723646846",
+      "properties": {
+        "@id": "node/13723646846",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3721371,
+          43.0864641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723646847",
+      "properties": {
+        "@id": "node/13723646847",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3733521,
+          43.0902934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723646848",
+      "properties": {
+        "@id": "node/13723646848",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3719771,
+          43.0923261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723646849",
+      "properties": {
+        "@id": "node/13723646849",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3676492,
+          43.0903019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723690353",
+      "properties": {
+        "@id": "node/13723690353",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3594611,
+          43.0827675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723690354",
+      "properties": {
+        "@id": "node/13723690354",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3552195,
+          43.0845125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723690355",
+      "properties": {
+        "@id": "node/13723690355",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3563897,
+          43.0852411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723745749",
+      "properties": {
+        "@id": "node/13723745749",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3564627,
+          43.0906089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723745752",
+      "properties": {
+        "@id": "node/13723745752",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3568118,
+          43.0950986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13723745753",
+      "properties": {
+        "@id": "node/13723745753",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "name": "Little Free Library"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3563488,
+          43.0947453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13906130196",
+      "properties": {
+        "@id": "node/13906130196",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3941576,
+          43.0673943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13932262176",
+      "properties": {
+        "@id": "node/13932262176",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3877703,
+          43.0771593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13932557061",
+      "properties": {
+        "@id": "node/13932557061",
+        "amenity": "public_bookcase",
+        "covered": "no",
+        "indoor": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.38427,
+          43.0765773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13943612702",
+      "properties": {
+        "@id": "node/13943612702",
+        "addr:housenumber": "802",
+        "addr:street": "East Gorham Street",
+        "amenity": "public_bookcase",
+        "check_date": "2026-06-15",
+        "public_bookcase:type": "building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3788945,
+          43.0840857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13943821797",
+      "properties": {
+        "@id": "node/13943821797",
+        "addr:housenumber": "1028",
+        "addr:street": "East Dayton Street",
+        "amenity": "public_bookcase",
+        "check_date": "2026-06-15",
+        "public_bookcase:type": "wooden_cabinet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3727581,
+          43.0857477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13944128481",
+      "properties": {
+        "@id": "node/13944128481",
+        "addr:housenumber": "1237",
+        "addr:street": "East Dayton Street",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "public_bookcase:type": "wooden_cabinet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3686636,
+          43.0883612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13946521921",
+      "properties": {
+        "@id": "node/13946521921",
+        "amenity": "public_bookcase",
+        "brand": "Little Free Library",
+        "brand:wikidata": "Q6650101",
+        "check_date": "2026-06-16",
+        "public_bookcase:type": "reading_box"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3622933,
+          43.0835843
+        ]
+      }
+    }
+  ]
+}
