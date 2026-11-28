@@ -17,4 +17,4 @@ out skel qt;
 
 1. Download the results as a geojson file
 
-![Screenshot]("img/screenshot_geojson.png")
+![Screenshot](img/screenshot_geojson.png)
